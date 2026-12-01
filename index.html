@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
 
@@ -95,12 +95,21 @@
     <!-- LOGOS -->
     <section class="logos container">
       <p class="eyebrow" data-reveal>Entreprises et écoles</p>
-      <div class="logo-row">
-        <img src="assets/img/logo-royal-air-maroc.png" alt="Royal Air Maroc" data-reveal style="--d:0s">
-        <img src="assets/img/logo-disneyland-paris.png" alt="Disneyland Paris" data-reveal style="--d:.08s">
-        <img src="assets/img/logo-esiea.png" alt="ESIEA" data-reveal style="--d:.16s">
-        <img src="assets/img/logo-skema.png" alt="SKEMA Business School" data-reveal style="--d:.24s">
-        <img src="assets/img/logo-uqac.png" alt="Université du Québec à Chicoutimi" data-reveal style="--d:.32s">
+      <div class="logo-marquee" data-reveal>
+        <div class="logo-track">
+          <img height="44" src="assets/img/logo-royal-air-maroc.png" alt="Royal Air Maroc" class="logo-royal-air-maroc">
+          <img height="44" src="assets/img/logo-disneyland-paris.png" alt="Disneyland Paris" class="logo-disneyland-paris">
+          <img height="44" src="assets/img/logo-mydev.png" alt="myDev" class="logo-mydev">
+          <img height="44" src="assets/img/logo-esiea.png" alt="ESIEA" class="logo-esiea">
+          <img height="44" src="assets/img/logo-skema.png" alt="SKEMA Business School" class="logo-skema">
+          <img height="44" src="assets/img/logo-uqac.png" alt="Université du Québec à Chicoutimi" class="logo-uqac">
+          <img height="44" src="assets/img/logo-royal-air-maroc.png" alt="" class="logo-royal-air-maroc" aria-hidden="true">
+          <img height="44" src="assets/img/logo-disneyland-paris.png" alt="" class="logo-disneyland-paris" aria-hidden="true">
+          <img height="44" src="assets/img/logo-mydev.png" alt="" class="logo-mydev" aria-hidden="true">
+          <img height="44" src="assets/img/logo-esiea.png" alt="" class="logo-esiea" aria-hidden="true">
+          <img height="44" src="assets/img/logo-skema.png" alt="" class="logo-skema" aria-hidden="true">
+          <img height="44" src="assets/img/logo-uqac.png" alt="" class="logo-uqac" aria-hidden="true">
+        </div>
       </div>
     </section>
 
@@ -133,7 +142,7 @@
         <h2 class="section-title" data-reveal>Expérience.</h2>
         <ul class="xp-list">
           <li class="xp" data-reveal>
-            <div class="xp-meta"><img class="xp-logo" src="assets/img/logo-royal-air-maroc.png" alt="Royal Air Maroc"><span>Juil. 2025 — Janv. 2026</span><span>Casablanca</span></div>
+            <div class="xp-meta"><img height="30" class="xp-logo" src="assets/img/logo-royal-air-maroc.png" alt="Royal Air Maroc"><span>Juil. 2025 — Janv. 2026</span><span>Casablanca</span></div>
             <div class="xp-main">
               <h3>Data Scientist <em>· stage de fin d'études</em></h3>
               <p class="xp-co">Royal Air Maroc — Data Factory</p>
@@ -144,7 +153,7 @@
             </div>
           </li>
           <li class="xp" data-reveal>
-            <div class="xp-meta"><img class="xp-logo" src="assets/img/logo-disneyland-paris.png" alt="Disneyland Paris"><span>Depuis juin 2026</span><span>Chessy</span></div>
+            <div class="xp-meta"><img height="30" class="xp-logo" src="assets/img/logo-disneyland-paris.png" alt="Disneyland Paris"><span>Depuis juin 2026</span><span>Chessy</span></div>
             <div class="xp-main">
               <h3>Bagagiste <em>· temps partiel, week-ends</em></h3>
               <p class="xp-co">Disneyland Paris — Hôtel Santa Fe</p>
@@ -154,7 +163,7 @@
             </div>
           </li>
           <li class="xp" data-reveal>
-            <div class="xp-meta"><span>Mai — Août 2024</span><span>Dubaï</span></div>
+            <div class="xp-meta"><img height="30" class="xp-logo" src="assets/img/logo-mydev.png" alt="myDev"><span>Mai — Août 2024</span><span>Dubaï</span></div>
             <div class="xp-main">
               <h3>Développeur web <em>· stage</em></h3>
               <p class="xp-co">myDev</p>
@@ -274,17 +283,17 @@
         <h2 class="section-title" data-reveal>Ingénieur.<br><span class="muted">Et business.</span></h2>
         <div class="edu-grid">
           <article class="edu tilt" data-reveal>
-            <img class="edu-logo" src="assets/img/logo-esiea.png" alt="ESIEA"><span class="edu-year">2020 — 2026</span>
+            <img height="26" class="edu-logo" src="assets/img/logo-esiea.png" alt="ESIEA"><span class="edu-year">2020 — 2026</span>
             <h3>Diplôme d'ingénieur en informatique</h3>
             <p>ESIEA · majeure Software Engineering · Ivry-sur-Seine</p>
           </article>
           <article class="edu tilt" data-reveal style="--d:.1s">
-            <img class="edu-logo" src="assets/img/logo-skema.png" alt="SKEMA Business School"><span class="edu-year">2024 — 2026</span>
+            <img height="26" class="edu-logo" src="assets/img/logo-skema.png" alt="SKEMA Business School"><span class="edu-year">2024 — 2026</span>
             <h3>MSc AI for Business Transformation</h3>
             <p>SKEMA Business School · Suresnes</p>
           </article>
           <article class="edu tilt" data-reveal style="--d:.2s">
-            <img class="edu-logo" src="assets/img/logo-uqac.png" alt="UQAC"><span class="edu-year">2022 — 2023</span>
+            <img height="26" class="edu-logo" src="assets/img/logo-uqac.png" alt="UQAC"><span class="edu-year">2022 — 2023</span>
             <h3>Licence Informatique</h3>
             <p>Université du Québec à Chicoutimi · Canada</p>
           </article>
@@ -313,6 +322,6 @@
     <a href="#top">Haut de page ↑</a>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=3"></script>
 </body>
 </html>
