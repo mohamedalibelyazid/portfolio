@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed-Ali BELYAZID — Data Scientist</title>
+  <meta name="description" content="Portfolio de Mohamed-Ali BELYAZID, data scientist et ingénieur logiciel (ESIEA, SKEMA). Machine learning en production, séries temporelles, LLM.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Mohamed-Ali BELYAZID — Data Scientist">
+  <meta property="og:description" content="Des données aux décisions. Machine learning en production.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <svg class="loader-logo" viewBox="0 0 300 100">
+      <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle">MAB</text>
+    </svg>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Accueil">MAB</a>
+    <nav>
+      <a href="#impact">Impact</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+    </nav>
+    <a href="#contact" class="nav-cta magnetic">Contact</a>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow fade-up" style="--d:.1s">Mohamed-Ali BELYAZID</p>
+        <h1 class="hero-title" data-split>Des données.<br><span class="grad">Des décisions.</span></h1>
+        <p class="hero-sub fade-up" style="--d:.9s">
+          Data scientist et ingénieur logiciel. Je conçois des modèles de machine learning
+          qui passent du notebook à la production.
+        </p>
+        <div class="hero-cta fade-up" style="--d:1.1s">
+          <a href="#projets" class="btn btn-primary magnetic">Voir mes projets</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Me contacter <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- STATEMENT (scroll scrub) -->
+    <section class="statement" id="impact">
+      <div class="statement-sticky">
+        <p class="statement-text" data-scrub>
+          À la Data Factory de Royal Air Maroc, j'ai construit un modèle qui suit environ
+          1 000 correspondances par jour au hub de Casablanca, et qui réduit de 90 % la charge
+          de surveillance des équipes opérationnelles.
+        </p>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat" data-reveal>
+        <span class="stat-num" data-count="213000">0</span>
+        <span class="stat-label">vols analysés (2022-2024)</span>
+      </div>
+      <div class="stat" data-reveal style="--d:.1s">
+        <span class="stat-num"><span data-count="86">0</span>&nbsp;%</span>
+        <span class="stat-label">d'accuracy sur les ruptures de correspondance</span>
+      </div>
+      <div class="stat" data-reveal style="--d:.2s">
+        <span class="stat-num"><span data-count="97">0</span>&nbsp;%</span>
+        <span class="stat-label">de fiabilité sur les correspondances saines</span>
+      </div>
+      <div class="stat" data-reveal style="--d:.3s">
+        <span class="stat-num"><span data-count="33">0</span>&nbsp;min</span>
+        <span class="stat-label">de RMSE sur la prédiction des retards</span>
+      </div>
+    </section>
+
+    <!-- CASE STUDY (pinned) -->
+    <section class="case">
+      <div class="case-sticky">
+        <div class="case-head">
+          <p class="eyebrow">Étude de cas · Royal Air Maroc Data Factory</p>
+          <h2 class="section-title">Prédire les retards<br>avant qu'ils <span class="grad">cassent</span> une correspondance.</h2>
+        </div>
+        <div class="case-body">
+          <div class="case-visual">
+            <svg class="flights" viewBox="0 0 600 400" aria-hidden="true"></svg>
+            <div class="case-badge"><span class="dot"></span> CMN · hub Casablanca</div>
+          </div>
+          <ol class="case-steps">
+            <li><span class="step-n">01</span><div><h3>Cadrage</h3><p>Besoin défini avec le Centre de Contrôle des Opérations, méthode CRISP-DM et rituels agiles.</p></div></li>
+            <li><span class="step-n">02</span><div><h3>Données</h3><p>Pipeline Python sur 213 000 vols, de 2022 à 2024, avec feature engineering.</p></div></li>
+            <li><span class="step-n">03</span><div><h3>Modèle</h3><p>Architecture CatBoost en cascade : RMSE de 33 minutes, 86 % d'accuracy.</p></div></li>
+            <li><span class="step-n">04</span><div><h3>Production</h3><p>Déploiement Docker, rapport d'alertes quotidien automatisé, application de suivi temps réel.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience" id="parcours">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Parcours</p>
+        <h2 class="section-title" data-reveal>Expérience.</h2>
+        <ul class="xp-list">
+          <li class="xp" data-reveal>
+            <div class="xp-meta"><span>Juil. 2025 — Janv. 2026</span><span>Casablanca</span></div>
+            <div class="xp-main">
+              <h3>Data Scientist <em>· stage de fin d'études</em></h3>
+              <p class="xp-co">Royal Air Maroc — Data Factory</p>
+              <p>Prédiction des retards et des ruptures de correspondance. Pipeline Python sur 213 000 vols,
+                CatBoost en cascade, mise en production Docker, rapport d'alertes quotidien et application
+                de suivi des vols en temps réel (FastAPI, Streamlit, CI/CD GitHub) développée en autonomie.</p>
+              <div class="tags"><span>Python</span><span>CatBoost</span><span>Docker</span><span>FastAPI</span><span>Streamlit</span><span>CRISP-DM</span></div>
+            </div>
+          </li>
+          <li class="xp" data-reveal>
+            <div class="xp-meta"><span>Depuis juin 2026</span><span>Chessy</span></div>
+            <div class="xp-main">
+              <h3>Bagagiste <em>· temps partiel, week-ends</em></h3>
+              <p class="xp-co">Disneyland Paris — Hôtel Santa Fe</p>
+              <p>Contribution à un projet d'automatisation du planning hebdomadaire, mené en partenariat
+                avec le service Workforce Insight.</p>
+              <div class="tags"><span>Opérations</span><span>Automatisation</span></div>
+            </div>
+          </li>
+          <li class="xp" data-reveal>
+            <div class="xp-meta"><span>Mai — Août 2024</span><span>Dubaï</span></div>
+            <div class="xp-main">
+              <h3>Développeur web <em>· stage</em></h3>
+              <p class="xp-co">myDev</p>
+              <p>Sites WordPress sur mesure pour plus de 5 clients, thèmes et plugins personnalisés,
+                optimisation Plesk et Cloudflare : temps de chargement réduit de 30 %.</p>
+              <div class="tags"><span>WordPress</span><span>JavaScript</span><span>Cloudflare</span><span>Plesk</span></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS (horizontal) -->
+    <section class="projects" id="projets">
+      <div class="projects-sticky">
+        <div class="projects-head container">
+          <p class="eyebrow">Projets</p>
+          <h2 class="section-title">Du modèle<br>à l'interface.</h2>
+        </div>
+        <div class="track">
+          <article class="card tilt">
+            <div class="card-visual v-radar"><span></span><span></span><span></span><i></i></div>
+            <p class="card-kicker">Royal Air Maroc</p>
+            <h3>Suivi des vols en temps réel</h3>
+            <p>Application développée en autonomie pour suivre les vols et les correspondances à risque.</p>
+            <div class="tags"><span>FastAPI</span><span>Streamlit</span><span>CI/CD</span></div>
+          </article>
+          <article class="card tilt">
+            <div class="card-visual v-chat">
+              <div class="bubble b1">Quel métier pour moi ?</div>
+              <div class="bubble b2">Je cherche des offres…</div>
+              <div class="bubble b3"><i></i><i></i><i></i></div>
+            </div>
+            <p class="card-kicker">SKEMA Business School</p>
+            <h3>Chatbot d'orientation professionnelle</h3>
+            <p>Agent ReAct qui interroge des offres d'emploi réelles pour orienter l'utilisateur.</p>
+            <div class="tags"><span>LangChain</span><span>LLM</span><span>API Adzuna</span><span>Streamlit</span></div>
+          </article>
+          <article class="card tilt">
+            <div class="card-visual v-chart">
+              <svg viewBox="0 0 300 140" preserveAspectRatio="none">
+                <path class="area" d="M0,110 C30,90 50,60 80,72 S130,30 160,50 S210,95 240,60 S280,20 300,30 L300,140 L0,140Z"/>
+                <path class="line" d="M0,110 C30,90 50,60 80,72 S130,30 160,50 S210,95 240,60 S280,20 300,30"/>
+                <path class="line forecast" d="M0,104 C30,94 50,66 80,70 S130,38 160,48 S210,88 240,64 S280,28 300,34"/>
+              </svg>
+            </div>
+            <p class="card-kicker">SKEMA × Engie</p>
+            <h3>Optimisation de la consommation énergétique</h3>
+            <p>Prévision de séries temporelles de consommation, comparaison statistique et deep learning.</p>
+            <div class="tags"><span>ARIMA</span><span>LSTM</span><span>Séries temporelles</span></div>
+          </article>
+          <article class="card tilt">
+            <div class="card-visual v-gauge">
+              <svg viewBox="0 0 200 120"><path class="g-bg" d="M20,110 A80,80 0 0 1 180,110"/><path class="g-fg" d="M20,110 A80,80 0 0 1 180,110"/></svg>
+              <span class="g-val">−30 %</span>
+            </div>
+            <p class="card-kicker">myDev · Dubaï</p>
+            <h3>Sites WordPress sur mesure</h3>
+            <p>Plus de 5 sites clients, thèmes et plugins personnalisés, temps de chargement réduit de 30 %.</p>
+            <div class="tags"><span>WordPress</span><span>Cloudflare</span><span>Plesk</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="competences">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Compétences</p>
+        <h2 class="section-title" data-reveal>La boîte à outils.</h2>
+      </div>
+      <div class="marquee" aria-label="Data et machine learning">
+        <div class="marquee-row">
+          <span>Python</span><span>pandas</span><span>scikit-learn</span><span>CatBoost</span><span>XGBoost</span><span>SQL</span><span>NoSQL</span><span>R</span><span>Deep learning</span><span>LSTM / RNN</span><span>Séries temporelles</span><span>Feature engineering</span><span>SHAP</span>
+        </div>
+      </div>
+      <div class="marquee reverse" aria-label="Ingénierie et produit">
+        <div class="marquee-row">
+          <span>LLM &amp; agents</span><span>LangChain</span><span>Docker</span><span>FastAPI</span><span>Streamlit</span><span>Git &amp; GitHub</span><span>CI/CD</span><span>Power BI</span><span>RapidMiner</span><span>Java</span><span>C</span><span>JavaScript</span><span>Power Apps</span>
+        </div>
+      </div>
+      <div class="container skill-grid">
+        <div class="skill-card" data-reveal>
+          <h3>Méthode</h3>
+          <p>CRISP-DM, Agile, Scrum, cadrage du besoin, conduite du changement.</p>
+        </div>
+        <div class="skill-card" data-reveal style="--d:.1s">
+          <h3>Langues</h3>
+          <p>Français langue maternelle<br>Anglais TOEIC 850 (B2+)<br>Arabe B1</p>
+        </div>
+        <div class="skill-card" data-reveal style="--d:.2s">
+          <h3>Certifications</h3>
+          <p>AgilePM Foundation (APMG)<br>AWS Cloud Practitioner<br>Machine Learning with Python<br>42 certifications DataCamp</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Formation</p>
+        <h2 class="section-title" data-reveal>Ingénieur.<br><span class="muted">Et business.</span></h2>
+        <div class="edu-grid">
+          <article class="edu tilt" data-reveal>
+            <span class="edu-year">2020 — 2026</span>
+            <h3>Diplôme d'ingénieur en informatique</h3>
+            <p>ESIEA · majeure Software Engineering · Ivry-sur-Seine</p>
+          </article>
+          <article class="edu tilt" data-reveal style="--d:.1s">
+            <span class="edu-year">2024 — 2026</span>
+            <h3>MSc AI for Business Transformation</h3>
+            <p>SKEMA Business School · Suresnes</p>
+          </article>
+          <article class="edu tilt" data-reveal style="--d:.2s">
+            <span class="edu-year">2022 — 2023</span>
+            <h3>Licence Informatique</h3>
+            <p>Université du Québec à Chicoutimi · Canada</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <p class="eyebrow" data-reveal>Contact</p>
+        <h2 class="contact-title" data-split-scroll>Parlons <span class="grad">data.</span></h2>
+        <p class="contact-sub" data-reveal>Basé à Torcy, Île-de-France. Ouvert aux postes en data science, data analyse et IA.</p>
+        <div class="contact-cta" data-reveal>
+          <a href="mailto:mohamedali.belyazid@gmail.com" class="btn btn-primary btn-lg magnetic">mohamedali.belyazid@gmail.com</a>
+          <a href="https://linkedin.com/in/mabelyazid" target="_blank" rel="noopener" class="btn btn-ghost btn-lg magnetic">LinkedIn <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="logo">MAB</span>
+    <span>© <span id="year">2026</span> Mohamed-Ali BELYAZID</span>
+    <a href="#top">Haut de page ↑</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
