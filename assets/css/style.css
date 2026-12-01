@@ -424,3 +424,30 @@ body.loaded .scroll-cue { opacity: 1; }
   .statement-sticky { position: relative; height: auto; padding: 160px var(--pad); }
   .statement-text .sw { color: var(--fg); }
 }
+
+/* ---------- Logos ---------- */
+.logos { padding-bottom: 160px; text-align: center; }
+.logo-row {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: clamp(32px, 6vw, 88px); margin-top: 24px;
+}
+.logo-row img {
+  height: clamp(28px, 4vw, 48px); width: auto; opacity: 0;
+  filter: drop-shadow(0 0 0 transparent);
+}
+.logo-row img.in { opacity: .55; }
+.logo-row img.in:hover { opacity: 1; transform: translateY(-4px) scale(1.04); transition: opacity .4s, transform .6s var(--ease); }
+.logo-row img[alt="Royal Air Maroc"] { height: clamp(40px, 5.5vw, 68px); }
+.xp-logo { height: 30px; width: auto; max-width: 150px; object-fit: contain; object-position: left; opacity: .8; margin-bottom: 14px; }
+.edu-logo { position: absolute; top: 30px; right: 32px; height: 26px; width: auto; max-width: 130px; object-fit: contain; object-position: right; opacity: .75; }
+
+/* ---------- Breaksheet visual ---------- */
+.v-sheet { display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 24px 22px;
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 1px, transparent 1px 12.5%); }
+.sheet-row { position: relative; height: 12px; border-radius: 6px; background: rgba(255,255,255,.04); }
+.sheet-row i { position: absolute; top: 0; bottom: 0; left: var(--x); width: var(--w); border-radius: 6px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2)); transform: scaleX(0); transform-origin: left;
+  animation: shift 4.5s var(--ease) infinite; animation-delay: var(--d); }
+.sheet-row:nth-child(odd) i { background: linear-gradient(90deg, var(--accent-3), var(--accent)); }
+@keyframes shift { 0% { transform: scaleX(0); } 25%, 80% { transform: scaleX(1); } 100% { transform: scaleX(0); opacity: 0; } }
+.v-badge { position: absolute; top: 12px; right: 12px; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.1); }
